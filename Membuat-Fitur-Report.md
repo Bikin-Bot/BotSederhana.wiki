@@ -55,4 +55,6 @@ bot.replyToUser(`Dilaporkan!${admintag}`,{parse_mode:'HTML'}) //mengirim pesan.
 })
 //-- Fungsi baru sampai disini jangan hapus bagian di bawah ini --//
 }
-```
+```  
+  
+[Materi Sebelumnya - Hi Bot](https://github.com/Bikin-Bot/BotSederhana/wiki/Hi-Bot)
