@@ -74,6 +74,3 @@ itu artinya username bot kamu udah ada yang pakai. silahkan kirim username lain 
 
 ### Source Code
 Source Code dapat kamu temukan di [sini](https://github.com/Bikin-Bot/BotSederhana/blob/main/MATERI%201/simpleBot.gs)
-
-Artikel ini : 
-👍🏻 👎🏻 
