@@ -48,7 +48,7 @@ jika hasilnya true maka proses setWebhook sudah selesai. kamu boleh menghapus ba
 
 ### Bikin bot
 1. Pergi ke [botFather](https://t.me/BotFather) kemudian klik /start
-2. kirim pesan `/newbot` ke [botFatherer](https://t.me/BotFather)
+2. kirim pesan `/newbot` ke [botFather](https://t.me/BotFather)
 3. kemudian kamu akan mendapatkan pesan seperti ini 
 
 > `Alright, a new bot. How are we going to call it? Please choose a name for your bot.`
