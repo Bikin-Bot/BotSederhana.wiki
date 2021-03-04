@@ -20,6 +20,9 @@ function doPost(e){
   bot.command('start',(res)=>{
     bot.reply('Hi,Welcome!')
   })
+  //-- Tambahan fungsi/fitur taruh di bawah sini --//
+    //-- mulai dari sini ya! --//
+//-- Fungsi baru sampai disini jangan hapus bagian di bawah ini --//
 } 
 ```
 fungsi doPost disini sesuai namanya untuk menghandle post data dari telegram dan bot.handleUpdate disini untuk memverifikasi apakah itu update dari telegram atau tidak.
