@@ -73,4 +73,6 @@ Token bot ini bersifat rahasia jadi kamu harus menjaganya. jika sudah terlanjur 
 
 > `Sorry, this username is already taken. Please try something different.`
 
-itu artinya username bot kamu udah ada yang pakai. silahkan kirim username lain sampai mendapatkan pesan `Done!...`
+itu artinya username bot kamu udah ada yang pakai. silahkan kirim username lain sampai mendapatkan pesan `Done!...`  
+  
+[Materi Selanjutnya - Membuat Fitur Report](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Report)
