@@ -7,7 +7,6 @@ dikesempatan kali ini saya akan memberikan tutorial membuat bot menggunakan libr
  [Deploy dan setWebhook](#deploy-dan-setwebhook)  
  [Catatan](#catatan)  
  [Bikin bot](#bikin-bot)  
- [Source Code](#source-code)
 ### Membuat variable
 ```javascript
 var bot = new butthx.bot('TOKEN_BOT_MU')
@@ -71,6 +70,3 @@ Token bot ini bersifat rahasia jadi kamu harus menjaganya. jika sudah terlanjur 
 > `Sorry, this username is already taken. Please try something different.`
 
 itu artinya username bot kamu udah ada yang pakai. silahkan kirim username lain sampai mendapatkan pesan `Done!...`
-
-### Source Code
-Source Code dapat kamu temukan di [sini](https://github.com/Bikin-Bot/BotSederhana/blob/main/MATERI%201/simpleBot.gs)
