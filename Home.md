@@ -1,1 +1,3 @@
-Welcome to the BotSederhana wiki!
+### Welcome
+Hai 👋🏻. Selamat Datang.
+Daftar Materi :
