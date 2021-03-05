@@ -57,5 +57,5 @@ bot.replyToUser(`Dilaporkan!${admintag}`,{parse_mode:'HTML'}) //mengirim pesan.
 }
 ```  
   
-[Materi Sebelumnya - Hi Bot](https://github.com/Bikin-Bot/BotSederhana/wiki/Hi-Bot)
+[Materi Sebelumnya - Hi Bot](https://github.com/Bikin-Bot/BotSederhana/wiki/Hi-Bot)   
 [Materi Berikutnya - Membuat Fitur Sticker To Img](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Sticker-To-Img)
