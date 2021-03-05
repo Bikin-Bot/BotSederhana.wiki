@@ -1,8 +1,9 @@
 Hai. Bagaimana kabarmu? semoga kamu baik baik saja.
-Kali ini kita akan membuat command /toimg seperti bot yang ada di grup grup telegram.
+Kali ini kita akan membuat command `/toimg`.
 Pastikan kamu telah mengikuti materi [Hi bot](https://github.com/Bikin-Bot/BotSederhana/wiki/Hi-Bot) ya. Karena semua materi berhubungan dengan materi tersebut.
 
 ### Membuat fungsi convert
+Jika kamu menggunakan library versi `6` : 
 ```javascript
 function fileUrl(file_id){
   var id = bot.getFile(file_id)
@@ -11,7 +12,7 @@ function fileUrl(file_id){
   return url
 }
 ```
-Jika kamu menggunakan lib versi 8 keatas kamu bisa langsung seperti ini : 
+Jika kamu menggunakan library versi `8` keatas kamu bisa langsung seperti ini : 
 ```javascript
 function fileUrl(file_id){
   let url = bot.getPathFileLink(file_id)
