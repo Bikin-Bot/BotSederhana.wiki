@@ -55,17 +55,11 @@ function broadcast(text,entities){ //entities disini di butuhkan untuk memformat
 }
 ```
 Kedua fungsi di atas dapat ditaruh di luar fungsi doPost atau di taruh di file script terpisah.
-
-### Menyimpan user
-Taruh bagian ini dibawah `bot.handleUpdate(e)`
+  
+### Membuat Command
+Taruh fungsi ini di dalam fungsi doPost lebih tepatnya dibawah tulisan //-- mulai dari sini ya! --//  
 ```javascript
 saveUser(bot.update.message.chat.id)
-```
-Fungsi ini kita gunakan untuk menyimpan user ketika ada pesan masuk. 
-### Membuat Command
-Fungsi ini taruh didalam fungsi doPost.
-  
-```javascript
 bot.cmd(["broadcast","announcement"],(res)=>{ // command /broadcast atau /announcement akan di eksekusi
      let adminId = 1234567890 // id admin (id kamu)
      if(res.message.from.id == adminId){ // jika admin
@@ -80,7 +74,6 @@ Ganti value dari adminId dengan id kamu
 ### Catatan
 - Pastikan Library miniSheetdb bang hasan sudah terinstal
 - Pastikan Library butthx sudah terinstal dan versi terbaru
-- Pastikan sudah mengikuti materi Hi Bot.
 - bugs? silakan join [grup diskusi](https://t.me/butthxdiscuss) untuk mendapatkan bantuan.
 
 [Materi Sebelumnya - Membuat Fitur Sticker To Img](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Sticker-To-Img)
