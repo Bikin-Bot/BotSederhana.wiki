@@ -83,4 +83,4 @@ Ganti value dari adminId dengan id kamu
 - Pastikan sudah mengikuti materi Hi Bot.
 - bugs? silakan join [grup diskusi](https://t.me/butthxdiscuss) untuk mendapatkan bantuan.
 
-[Materi Sebelumnya - Membuat Fitur Report](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Report)
+[Materi Sebelumnya - Membuat Fitur Sticker To Img](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Sticker-To-Img)
