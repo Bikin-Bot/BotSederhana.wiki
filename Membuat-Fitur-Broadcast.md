@@ -1,5 +1,5 @@
 Hai, Bagaimana kabar kalian? semoga baik baik saja. Kali ini kita akan membuat command `/broadcast`.   
-Sebelum memulai materi ini pastikan kalian sudah menambahkan library miniSheetdb bang hasan. Id library nya `1NLQhvkXR9BHzlLELujjwFuEwY9rKaSPGZdE9Fqlfuccza0T4Fe3n5kXk`. Dan kalian telah mengikuti materi Hi bot.
+Sebelum memulai materi ini pastikan kalian sudah menambahkan library miniSheetdb bang hasan. Id library nya `1NLQhvkXR9BHzlLELujjwFuEwY9rKaSPGZdE9Fqlfuccza0T4Fe3n5kXk`. Dan kalian telah mengikuti materi [Hi bot](https://github.com/Bikin-Bot/BotSederhana/wiki/Hi-Bot).
   
 Difficulty level : **`Medium`**
   
@@ -81,4 +81,6 @@ Ganti value dari adminId dengan id kamu
 - Pastikan Library miniSheetdb bang hasan sudah terinstal
 - Pastikan Library butthx sudah terinstal dan versi terbaru
 - Pastikan sudah mengikuti materi Hi Bot.
-- bugs? silakan join grup diskusi untuk mendapatkan bantuan.
+- bugs? silakan join [grup diskusi](https://t.me/butthxdiscuss) untuk mendapatkan bantuan.
+
+[Materi Sebelumnya - Membuat Fitur Report](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Report)
