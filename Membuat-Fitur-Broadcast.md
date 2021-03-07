@@ -57,7 +57,7 @@ function broadcast(text,entities){ //entities disini di butuhkan untuk memformat
 Kedua fungsi di atas dapat ditaruh di luar fungsi doPost atau di taruh di file script terpisah.
   
 ### Membuat Command
-Taruh fungsi ini di dalam fungsi doPost lebih tepatnya dibawah tulisan //-- mulai dari sini ya! --//  
+Taruh fungsi ini di dalam fungsi doPost lebih tepatnya dibawah tulisan `//-- mulai dari sini ya! --//`  
 ```javascript
 saveUser(bot.update.message.chat.id)
 bot.cmd(["broadcast","announcement"],(res)=>{ // command /broadcast atau /announcement akan di eksekusi
