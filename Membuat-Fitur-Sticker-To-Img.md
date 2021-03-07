@@ -44,4 +44,5 @@ Oke kamu sudah berhasil membuat fitur sticker to img.
 - File link berisi token bot kalian jadi lebih baik tidak mengirim file_link ini! Kalo ngirim file_pathnya aja boleh sih:)
 - Pastikan kalian memasang libnya di v8 atau yang lebih tinggi (Mendukung)
 
-[Materi Sebelumnya - Membuat Fitur Report](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Report)
+[Materi Sebelumnya - Membuat Fitur Report](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Report)    
+[Materi Berikutnya - Membuat Fitur Broadcast](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Broadcast)
