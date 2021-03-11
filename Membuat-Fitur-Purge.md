@@ -13,6 +13,7 @@ untuk lebih mudah kita gunakan bot.build.loop tapi kalian juga bisa menggunakan 
 let msg_id = res.message.reply_to_message.message_id //message_id awal
 let msg_now = res.message.message_id //message_id akhir
 let count = Math.abs(msg_now - msg_id ) //selisih dari awal dan akhir
+ bot.deleteMessage(res.message.chat.id,res.message.reply_to_message.message_id) // delete message awal
 bot.build.loop(count,(i)=>{
   msg_id ++
   try{
@@ -32,6 +33,8 @@ if(!res.message.reply_to_message){
 let msg_id = res.message.reply_to_message.message_id //message_id awal
 let msg_now = res.message.message_id //message_id akhir
 let count = Math.abs(msg_now - msg_id ) //selisih dari awal dan akhir
+ bot.deleteMessage(res.message.chat.id,res.message.reply_to_message.message_id) // delete message awal
+
 // looping
 bot.build.loop(count,(i)=>{
   msg_id ++
@@ -40,8 +43,7 @@ bot.build.loop(count,(i)=>{
   }catch(error){
   }
 })
-bot.deleteMessage(res.message.chat.id,msg_now) // delete message akhir
-return bot.deleteMessage(res.message.chat.id,res.message.reply_to_message.message_id) // delete message awal
+return bot.deleteMessage(res.message.chat.id,msg_now) // delete message akhir
 },true)
 ```
 Fungsi try catch disini untuk mencegah agar bot tidak berhenti saat error.
