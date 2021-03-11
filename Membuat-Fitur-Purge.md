@@ -41,6 +41,7 @@ bot.build.loop(count,(i)=>{
   }
 })
 bot.deleteMessage(res.message.chat.id,msg_now) // delete message akhir
+return bot.deleteMessage(res.message.chat.id,res.message.reply_to_message.message_id) // delete message awal
 },true)
 ```
 Fungsi try catch disini untuk mencegah agar bot tidak berhenti saat error.
