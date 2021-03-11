@@ -1,5 +1,26 @@
 Hai bagaimana kabar kalian semoga kalian baik baik saja. Kali ini kita akan membuat command `/purge` pastikan kalian telah mengikuti materi [Hi Bot](https://github.com/Bikin-Bot/BotSederhana/wiki/Hi-Bot)
+### Mendapatkan Selisih
+untuk mendapatkan selisih kita gunakan `Math.abs()`
+```javascript
+let msg_id = res.message.reply_to_message.message_id //message_id awal
+let msg_now = res.message.message_id //message_id akhir
+let count = Math.abs(msg_now - msg_id ) //selisih dari awal dan akhir
+```
+### Looping
+untuk lebih mudah kita gunakan bot.build.loop tapi kalian juga bisa menggunakan for loop kok
 
+```javascript
+let msg_id = res.message.reply_to_message.message_id //message_id awal
+let msg_now = res.message.message_id //message_id akhir
+let count = Math.abs(msg_now - msg_id ) //selisih dari awal dan akhir
+bot.build.loop(count,(i)=>{
+  msg_id ++
+  try{
+ bot.deleteMessage(res.message.chat.id,msg_id)
+  }catch(error){
+  }
+})
+```
 ### Membuat Command
 ```javascript
 bot.cmd('purge',(res)=>{
