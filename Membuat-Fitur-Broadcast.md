@@ -75,5 +75,3 @@ Ganti value dari adminId dengan id kamu
 - Pastikan Library miniSheetdb bang hasan sudah terinstal
 - Pastikan Library butthx sudah terinstal dan versi terbaru
 - bugs? silakan join [grup diskusi](https://t.me/butthxdiscuss) untuk mendapatkan bantuan.
-
-[Materi Sebelumnya - Membuat Fitur Sticker To Img](https://github.com/Bikin-Bot/BotSederhana/wiki/Membuat-Fitur-Sticker-To-Img)
