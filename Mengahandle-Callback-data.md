@@ -90,7 +90,7 @@ function running(update){ //nama fungsi boleh bebas
 Untuk debug silakan gabung ke grup dan kirimkan kode ini untuk memulai debug..
 ```javascript
 /debug 
-saveCallback('bot.editText("Tombol Hai di Klik")')
+saveCallback('callback data','bot.editText("Tombol Hai di Klik")')
 bot.reply("ini contoh",{
   reply_markup : {
    inline_keyboard : [[{
