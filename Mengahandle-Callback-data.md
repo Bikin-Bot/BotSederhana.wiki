@@ -100,3 +100,4 @@ bot.reply("ini contoh",{
  }
 })
 ```
+Untuk menjaga agar kode debug tidak error. sebaiknya copas dari [sini](https://del.dog/raw/zunucrifel)
