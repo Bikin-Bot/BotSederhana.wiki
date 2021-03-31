@@ -74,4 +74,5 @@ Ganti value dari adminId dengan id kamu
 ### Catatan
 - Pastikan Library miniSheetdb bang hasan sudah terinstal
 - Pastikan Library butthx sudah terinstal dan versi terbaru
+- Pastikan kolom A baris ke 1 sudah di isi dengan `userid` untuk mencegah error
 - bugs? silakan join [grup diskusi](https://t.me/butthxdiscuss) untuk mendapatkan bantuan.
