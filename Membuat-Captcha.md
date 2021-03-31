@@ -1,4 +1,4 @@
-Ini adalah plugin official dari @butthx. 
+Plugin ini tetap dapat digunakan jika tidak menggunakan library `butthx` ganti `bot.update` dengan `update` data dari library yang anda install
 ### Instalasi 
 Install library plugin terlebih dahulu. 
 `1-INkqNO6Gwy2ldPAwIDj4wS6b0QDatEIUce7YY3Wl63fkoisaf1sQlzx`
