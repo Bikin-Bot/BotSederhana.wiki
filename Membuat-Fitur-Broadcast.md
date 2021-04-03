@@ -9,7 +9,8 @@ Taruh variable ini dibawah `var bot = ...`
 ### Membuat Fungsi SaveUser
 Fungsi ini kita butuhkan untuk menyimpan data di Spreadsheet.  
 ```javascript
-function saveUser(userID){
+function saveUser(update){
+ let userID = update.message.chat.id || update.callback_query.message.chat.id || update.edited_message.chat.id;
  let range = db.has(userID) // kita cek apakah id user ada atau tidak.
  if(!range){ //jika belum ada maka kita tambahin
   let row = db.sheet.getLastRow() + 1 // kita ambil baris terakhir
@@ -59,7 +60,7 @@ Kedua fungsi di atas dapat ditaruh di luar fungsi doPost atau di taruh di file s
 ### Membuat Command
 Taruh fungsi ini di dalam fungsi doPost lebih tepatnya dibawah tulisan `//-- mulai dari sini ya! --//`  
 ```javascript
-saveUser(bot.update.message.chat.id)
+saveUser(bot.update)
 bot.cmd(["broadcast","announcement"],(res)=>{ // command /broadcast atau /announcement akan di eksekusi
      let adminId = 1234567890 // id admin (id kamu)
      if(res.message.from.id == adminId){ // jika admin
