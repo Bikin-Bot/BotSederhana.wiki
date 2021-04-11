@@ -12,10 +12,10 @@ function fileUrl(file_id){
   return url
 }
 ```
-Jika kamu menggunakan library versi `8` keatas kamu bisa langsung seperti ini : 
+Jika kamu menggunakan library versi `15` keatas kamu bisa langsung seperti ini : 
 ```javascript
 function fileUrl(file_id){
-  let url = bot.getPathFileLink(file_id)
+  let url = bot.getFileLink(file_id)
   return url
 }
 ```
